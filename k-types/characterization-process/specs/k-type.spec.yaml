@@ -1,8 +1,8 @@
 format_version: "0.1"
-$id: "https://raw.githubusercontent.com/semantic-dataspace/knowledge-types/characterization-process-v0.1.1/k-types/characterization-process/specs/k-type.spec.yaml"
+$id: "https://raw.githubusercontent.com/semantic-dataspace/knowledge-types/characterization-process-v0.1.2/k-types/characterization-process/specs/k-type.spec.yaml"
 
 id: characterization-process
-version: "0.1.1"
+version: "0.1.2"
 maturity: 'draft'
 
 name: "Characterization Process"
@@ -29,7 +29,7 @@ ontology_classes:
 
 semantic_schemas:
   - id: "characterization/generic/PMDCo"
-    version: "0.2.1"
+    version: "0.4.0"
     url: "https://github.com/semantic-dataspace/semantic-schemas/blob/kiran/schemas/characterization/generic/PMDCo/specs/schema.oold.yaml"
     role: measurement_step
 
